@@ -1,0 +1,52 @@
+{
+  "name": "dsh-theme-toggle",
+  "version": "0.1.0",
+  "description": "Adds a compact light, dark, and system appearance switcher to the top of the sidebar account menu in DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DemonIOI/dsh-theme-toggle.git"
+  },
+  "homepage": "https://github.com/DemonIOI/dsh-theme-toggle#readme",
+  "bugs": {
+    "url": "https://github.com/DemonIOI/dsh-theme-toggle/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "screenshots.json",
+    "assets",
+    "README.md",
+    "docs"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "appearance",
+    "dark-mode"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# dsh-theme-toggle bundle: one browser-only row that adds the appearance
+# control to the sidebar account menu.
+- insert:
+    - id: theme-toggle
+      name: dsh-theme-toggle
